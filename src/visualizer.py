@@ -608,4 +608,4 @@ def visualize_pipeline_parallelism_dash(
         Timer(1.0, open_browser_tab).start()
     
     print(f"Starting Dash app on http://localhost:{port}/")
-    app.run_server(debug=debug, port=port)
+    app.run(debug=debug, port=port)

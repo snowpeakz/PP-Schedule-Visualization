@@ -53,6 +53,7 @@ def run_1f1b(cfg: DictConfig) -> None:
     )
     schedule = generate_1f1b_schedule(schedule_config)
     schedule.execute()
+    schedule.show()
 
     visualize_pipeline_parallelism_dash(schedule, port=cfg.visualization_port)
 
@@ -75,6 +76,7 @@ def run_interleave(cfg: DictConfig) -> None:
     )
     schedule = generate_1f1b_interleave_schedule(schedule_config)
     schedule.execute()
+    schedule.show()
     visualize_pipeline_parallelism_dash(schedule, port=cfg.visualization_port)
 
 
@@ -95,6 +97,7 @@ def run_zero_bubble_1p(cfg: DictConfig) -> None:
     )
     schedule = generate_zero_bubble_1p_schedule(schedule_config)
     schedule.execute()
+    schedule.show()
     visualize_pipeline_parallelism_dash(schedule, port=cfg.visualization_port)
 
 
@@ -115,6 +118,7 @@ def run_1f1b_overlap(cfg: DictConfig) -> None:
     )
     schedule = generate_1f1b_overlap_schedule(schedule_config)
     schedule.execute()
+    schedule.show()
     visualize_pipeline_parallelism_dash(schedule, port=cfg.visualization_port)
 
 def run_1f1b_interleave_overlap(cfg: DictConfig) -> None:
@@ -134,6 +138,7 @@ def run_1f1b_interleave_overlap(cfg: DictConfig) -> None:
     )
     schedule = generate_1f1b_interleave_overlap_schedule(schedule_config)
     schedule.execute()
+    schedule.show()
     visualize_pipeline_parallelism_dash(schedule, port=cfg.visualization_port)
 
 def run_dualpipe(cfg: DictConfig) -> None:
@@ -154,6 +159,7 @@ def run_dualpipe(cfg: DictConfig) -> None:
     )
     schedule = generate_dualpipe_schedule(schedule_config)
     schedule.execute()
+    schedule.show()
     visualize_pipeline_parallelism_dash(schedule, port=cfg.visualization_port)
 
 def run_dualpipe_v(cfg: DictConfig) -> None:
@@ -173,6 +179,7 @@ def run_dualpipe_v(cfg: DictConfig) -> None:
     )
     schedule = generate_dualpipe_v_schedule(schedule_config)
     schedule.execute()
+    schedule.show()
     visualize_pipeline_parallelism_dash(schedule, port=cfg.visualization_port)
 
 if __name__ == "__main__":
