@@ -1,0 +1,23 @@
+# Default configuration for Pipeline Parallelism Emulation
+num_devices: 3
+num_stages: 3
+num_batches: 32
+visualization_port: 8050
+strategy: "1f1b"  # Options: "1f1b", "interleave"
+p2p_latency: 3.6
+microbatch_group_size_per_vp_stage: null
+
+# Operation time configurations
+op_times:
+  forward:
+    0: 63
+    1: 97
+    2: 197
+  backward:
+    0: 182
+    1: 282
+    2: 203
+
+# eval Total execution time: 13438.40
+# act Total execution time: 13854.31
+# diff 3%
