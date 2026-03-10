@@ -1,0 +1,30 @@
+# Default configuration for Pipeline Parallelism Emulation
+num_devices: 4
+num_stages: 8
+num_batches: 32
+visualization_port: 8050
+strategy: "interleave"  # Options: "1f1b", "interleave"
+p2p_latency: 9
+microbatch_group_size_per_vp_stage: null
+
+# Operation time configurations
+op_times:
+  forward:
+    0: 13
+    1: 29
+    2: 29
+    3: 29
+    4: 29
+    5: 29
+    6: 29
+    7: 47
+  backward:
+    0: 40
+    1: 69
+    2: 69
+    3: 69
+    4: 69
+    5: 69
+    6: 69
+    7: 53
+
